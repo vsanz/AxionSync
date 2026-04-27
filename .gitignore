@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local convenience copies; canonical paper outputs live in outputs/
+figures/
+
+# Local clutter
+outputs/.DS_Store
+
+# Early smoke-test artifacts are not part of the paper-ready archive
+outputs/data/smoke_3d_*
+outputs/figures/smoke_3d_*

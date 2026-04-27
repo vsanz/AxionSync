@@ -1,0 +1,42 @@
+{
+  "config_path": "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/data/3d_study_config.json",
+  "cases_path": "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/data/3d_study_representative_cases.csv",
+  "selected_cases": [
+    {
+      "dx": 1.0,
+      "seed": 0
+    },
+    {
+      "dx": 4.0,
+      "seed": 2
+    }
+  ],
+  "voxel_threshold": 0.18895585378606672,
+  "iso_level": 0.15320108984953273,
+  "camera": {
+    "elev": 24.0,
+    "azim": -58.0
+  },
+  "created_files": [
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_voxel_dx1p0_seed0.png",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_voxel_dx1p0_seed0.pdf",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_isosurface_dx1p0_seed0.png",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_isosurface_dx1p0_seed0.pdf",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_voxel_dx4p0_seed2.png",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_voxel_dx4p0_seed2.pdf",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_isosurface_dx4p0_seed2.png",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/figures/representative_3d_residual_isosurface_dx4p0_seed2.pdf"
+  ],
+  "cache_files": [
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/data/representative_volume_cache_dx1p0_seed0.npz",
+    "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs/data/representative_volume_cache_dx4p0_seed2.npz"
+  ],
+  "raw_theta_plot": {
+    "created": false,
+    "reason": "Skipped raw theta 3D plotting because the wrapped phase field is branch-cut dependent; the residual field around Psi_final is the physically interpretable 3D structure."
+  },
+  "method": {
+    "voxel": "matplotlib 3D voxels with shared thresholded positive/negative residual regions",
+    "isosurface": "scikit-image marching_cubes rendered with matplotlib Poly3DCollection"
+  }
+}

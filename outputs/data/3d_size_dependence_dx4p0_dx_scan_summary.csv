@@ -1,0 +1,2 @@
+dx,shape_label,L,nruns,R_uosc_mean,R_uosc_std,u_coh_mean,u_coh_std,R_final_mean,R_final_std,Egrad_final_mean,Egrad_final_std,Ekin_final_mean,Ekin_final_std
+4.0,32x32x32,32,1,0.9582291829173587,0.0,2.64,0.0,0.9896094892546833,0.0,0.09860804052790037,0.0,2.7035638949776617,0.0

@@ -1,0 +1,2 @@
+shape_label,L,dx,nruns,R_uosc_mean,R_uosc_std,u_coh_mean,u_coh_std,R_final_mean,R_final_std
+32x32x32,32,1.0,1,0.9964913090305222,0.0,1.36,0.0,0.998818459937286,0.0

@@ -1,0 +1,2 @@
+label,shape_label,dx,seed,u_osc,R_uosc,R_final,Psi_final
+dx=4,32x32x32,4.0,0,3.68,0.9582291829173587,0.9896094892546833,-0.001064975754113782

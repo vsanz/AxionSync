@@ -1,0 +1,67 @@
+{
+  "H_ref": 1.0,
+  "T0": 0.15,
+  "T_ref": 1.0,
+  "Ti": 5.0,
+  "baseline_seeds": [
+    0
+  ],
+  "baseline_shape": [
+    32,
+    32,
+    32
+  ],
+  "coherence_threshold": 0.5,
+  "du": 0.002,
+  "dx_scan_seeds": [
+    0,
+    2
+  ],
+  "dx_scan_shape": [
+    32,
+    32,
+    32
+  ],
+  "dx_scan_values": [
+    1.0,
+    4.0
+  ],
+  "expanded_size_scan_shapes": [
+    [
+      32,
+      32,
+      32
+    ]
+  ],
+  "include_size_48": false,
+  "m0": 0.05,
+  "n": 4.0,
+  "oscillation_target": 3.0,
+  "output_prefix": "3d_box",
+  "output_root": "/Users/veronicasanz/Dropbox/AxionSync/Numerics/outputs",
+  "representative_cases": [
+    [
+      1.0,
+      0,
+      "dx=1.0"
+    ],
+    [
+      4.0,
+      2,
+      "dx=4.0"
+    ]
+  ],
+  "size_scan_seeds": [
+    0
+  ],
+  "size_scan_shapes": [
+    [
+      32,
+      32,
+      32
+    ]
+  ],
+  "snapshot_every": 1000000,
+  "store_every": 20,
+  "u_max": 4.2
+}
